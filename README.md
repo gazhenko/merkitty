@@ -1,6 +1,6 @@
 # Memeow SeaWorld
 
-A wave has washed fifteen sea babies away. Bring them home with Merkitty, then play 120 little games in twelve worlds, dress her up, hatch pets and grow a garden.
+A wave has washed fifteen sea babies away. Bring them home with Merkitty, then play 180 little games in twelve worlds, dress her up, hatch pets and grow a garden. Sixty of the games practice second grade math or ask about animals.
 
 **Play: https://gazhenko.dev/merkitty/**
 
