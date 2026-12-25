@@ -1,9 +1,11 @@
 # Merkitty's Bubble Rescue
 
-A wave has washed fifteen sea babies away. Swim, leap and dress up with Merkitty, and bring them all home.
+A wave has washed fifteen sea babies away. Bring them home with Merkitty, then play 120 little games in twelve worlds, dress her up, hatch pets and grow a garden.
 
 **Play: https://gazhenko.dev/merkitty/**
 
-Made for iPad, and it also runs in other modern browsers. To keep it on an iPad, open the link in Safari, tap Share and choose Add to Home Screen. After that it plays without internet too. Progress is stored on that device only.
+Made for iPad, and it also runs in other modern browsers. To keep it on an iPad, open the link in Safari, tap Share and choose Add to Home Screen. After that it plays without internet too.
+
+Progress is stored on that device only. Safari may clear it when the game was not opened for a week, but the Home Screen app keeps it. The app starts from zero. Pause the game and tap For grown-ups to take progress along.
 
 This repository holds the finished game files. Software and font licences are in [LICENSES.txt](LICENSES.txt).
