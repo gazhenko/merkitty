@@ -25,8 +25,9 @@
 <script>
 // An iPad that is too old cannot even read the game, so this part says so.
 addEventListener('error', function (e) {
-  var text = document.getElementById('load-text'); if (window.swims || !text) return;
-  text.textContent = e.target && e.target.tagName === 'SCRIPT' ? 'No internet. Please try again soon!' : 'Merkitty needs a newer iPad (iPadOS 15 or later).';
+  var text = document.getElementById('load-text'), tag = e.target; if (window.swims || !text) return;
+  if (tag && tag.tagName === 'SCRIPT' && tag.getAttribute('data-toys')) text.textContent = 'No internet. Please try again soon!';
+  else if (/\/game\.[^/]*js/.test(e.filename || '')) text.textContent = 'Merkitty needs a newer iPad (iPadOS 15 or later).';
 }, true);
 </script>
 <script src="game.65f2743f0b.js" data-toys="toys.4cc8e0a694.bin" defer></script>
