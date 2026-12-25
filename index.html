@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Merkitty's Bubble Rescue</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="description" content="Swim, leap and dress up with Merkitty, and help fifteen sea babies find their way home.">
+<meta name="theme-color" content="#2f9fdc">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Merkitty">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-64.png">
+<link rel="preload" href="fredoka.99d6c78e04.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.776a4ed996.css">
+</head>
+<body>
+<canvas id="sea" aria-label="Merkitty swimming in the sea"></canvas>
+<div id="ui"></div>
+<div id="load"><img src="icon-180.png" width="150" height="150" alt=""><p id="load-text">Filling the sea...</p><div id="load-bar"><i></i></div></div>
+<noscript><p class="sorry">Merkitty needs JavaScript to swim.</p></noscript>
+<script>
+// An iPad that is too old cannot even read the game, so this part says so.
+addEventListener('error', function (e) {
+  var text = document.getElementById('load-text'); if (window.swims || !text) return;
+  text.textContent = e.target && e.target.tagName === 'SCRIPT' ? 'No internet. Please try again soon!' : 'Merkitty needs a newer iPad (iPadOS 15 or later).';
+}, true);
+</script>
+<script src="game.65f2743f0b.js" data-toys="toys.4cc8e0a694.bin" defer></script>
+</body>
+</html>
