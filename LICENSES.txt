@@ -1,4 +1,4 @@
-Merkitty's Bubble Rescue uses:
+Memeow SeaWorld uses:
 
 == three.js 0.188.0 ==
 The MIT License

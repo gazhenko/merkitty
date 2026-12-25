@@ -1,4 +1,4 @@
-# Merkitty's Bubble Rescue
+# Memeow SeaWorld
 
 A wave has washed fifteen sea babies away. Bring them home with Merkitty, then play 120 little games in twelve worlds, dress her up, hatch pets and grow a garden.
 
