@@ -1,5 +1,5 @@
 // Keeps the whole game on the iPad, so it also plays without internet.
-const NAME = 'merkitty-90909451d8', FILES = ['./', 'fredoka.99d6c78e04.woff2', 'toys.0c48225fe4.bin', 'worlds.b526d73cce.jpg', 'game.6d229739d0.js', 'style.87f7049a86.css', 'manifest.webmanifest', 'icon-64.png', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const NAME = 'merkitty-b247904dfe', FILES = ['./', 'fredoka.99d6c78e04.woff2', 'toys.0c48225fe4.bin', 'worlds.b526d73cce.jpg', 'game.347b608051.js', 'style.87f7049a86.css', 'manifest.webmanifest', 'icon-64.png', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 // Other games may live at the same address, so only old Merkitty files are thrown away.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(all => Promise.all(all.filter(k => k.startsWith('merkitty-') && k !== NAME).map(k => caches.delete(k)))).then(() => self.clients.claim())));
