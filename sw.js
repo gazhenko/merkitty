@@ -1,7 +1,7 @@
 // Keeps the whole game on the iPad, so it also plays without internet.
-const NAME = 'merkitty-b247904dfe', FILES = ['./', 'fredoka.99d6c78e04.woff2', 'toys.0c48225fe4.bin', 'worlds.b526d73cce.jpg', 'game.347b608051.js', 'style.87f7049a86.css', 'manifest.webmanifest', 'icon-64.png', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const NAME = 'merkitty-13e0952c3b', FILES = ['./', 'fredoka.99d6c78e04.woff2', 'toys.0c48225fe4.bin', 'worlds.b526d73cce.jpg', 'game.1ace50593f.js', 'style.87f7049a86.css', 'manifest.webmanifest', 'icon-64.png', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(NAME).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
-// Other games may live at the same address, so only old Merkitty files are thrown away.
+// Other games may live at the same address, so only old files of this game are thrown away.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(all => Promise.all(all.filter(k => k.startsWith('merkitty-') && k !== NAME).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
   const {request} = e, url = new URL(request.url); if (request.method !== 'GET' || url.origin !== location.origin || !url.href.startsWith(self.registration.scope)) return;
