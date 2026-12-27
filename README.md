@@ -4,6 +4,8 @@ A wave has washed fifteen sea babies away. Bring them home with Fintail, then pl
 
 **Play: https://gazhenko.dev/merkitty/**
 
+Start in Cozy Cove. The six sea gates open at 3, 6, 9, 12, 15 and 18 total stars. After the first gate, bring each family’s three babies home too. Find stars while swimming or play games on the map. Each game counts your best score, and opening a gate keeps all your stars.
+
 Made for iPad, and it also runs in other modern browsers. To keep it on an iPad, open the link in Safari, tap Share and choose Add to Home Screen. After that it plays without internet too.
 
 Pause to turn music, sound effects and reading aloud on or off separately.
